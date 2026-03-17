@@ -1,0 +1,1 @@
+//matrix n\m is given and two find sum of (l1,r1) and (l2,r2) and return the sum of the rectangle from(l1,r1) to (l2,r2)
